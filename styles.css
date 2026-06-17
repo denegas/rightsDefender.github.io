@@ -1,0 +1,301 @@
+*{ 
+  margin-top: 0; 
+    color: white;  
+    overflow-x: hidden; 
+   scrollbar-color: white #2f343a; 
+   scroll-behavior: smooth;
+} 
+body{ 
+    font-family: "Rubik Mono One", monospace;
+    width: 100%;
+    background-color: #2f343a;
+    margin-left: 0;
+    overflow-y: hidden;
+    }
+header{
+    padding-top: 50px;
+    user-select: none;
+    height: 8vh;
+    width: 100%;
+    background-color: #797f86;
+    margin-top: 0;
+    overflow: hidden;
+}
+header h1{
+   font-size: 2vw;
+   font-weight: 700;
+   line-height: 50px;
+   text-align: center;
+   overflow:hidden ;
+ 
+}
+#buttons-keep{
+    padding: 40px;
+    margin-top: 45px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    overflow-y: hidden;
+    border-radius:25%;
+    background-color: #454a50;
+    margin-left: 5vw;
+    margin-right: 5vw;
+}
+#buttons-keep button{
+    user-select: none;
+    color: white;
+    cursor: pointer;
+    border: solid 5px rgba(255, 255, 255, 0.89);
+    padding: 1vw;
+    border-radius: 5%;
+    width: 12%;
+    transition: all 0.3s ease;
+    transition-delay: 0.06s; 
+    background-color: #292828;
+    font-family:  "Kelly Slab", sans-serif;
+   /* font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;*/
+    margin-right: 3.5%;
+    font-size: 1vw;
+    letter-spacing: 0.2vw;
+}
+#buttons-keep button:hover{
+    border-radius: 25%;
+    color: black;
+    background-color: white;
+    /* border: solid 5px rgba(255, 255, 255, 0.89) ; */
+   /* color: rgba(45, 18, 113, 0.89);*/
+    font-weight: bold;
+    margin-top:-5px
+}
+#text_pol{
+    background-color: #5f646a;
+    text-align: left;
+    display: inline-block;
+    padding-left: 2vw;
+    padding-right: 2vw;
+    /* margin-left: 20%; */
+    align-self: center;
+    padding-bottom: 3.5vh;
+    margin-top: 4vw;
+    font-family: "Zen Maru Gothic", monospace;
+    width: 60vw;
+    overflow-y: hidden;
+    overflow-x: hidden;
+    margin-bottom: 0;
+}
+#text_pol h1{
+    text-align: center;
+}
+
+#textt {
+   font-size: 26px;
+}
+
+.second_zag {
+    margin-top: 20px;
+    font-size: 40px;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+#textt,#text_pol, .second_zag {
+    animation: fadeInUp 0.5s ease-out;
+    transform: translateY(0);
+    transition: opacity 0.3s ease-in-out;
+}
+
+.zag_in_text{
+    font-size: 40px;
+    font-weight: bold;
+}
+.lowerzag{
+    font-size: 30px;
+    font-weight: bold;
+}
+.studio{
+ border: 5px solid #24272c;
+ border-radius: 4%;
+}
+.img_container{
+    text-align: center;
+    
+}
+aside{
+    position: fixed;
+    left: 5px;
+    top: 35%;
+    display: inline;
+    width: 11vw;
+    height: 425px;
+    padding: 1.5vw;
+    background: #454a50;
+    line-height: 1.5;
+    border-radius: 5%;
+    font-family: 'Times New Roman', Times, monospace;
+}
+aside div{
+    line-height: 30px;
+    cursor: pointer;
+}
+aside div:hover{
+    font-weight: 700;
+}
+a{
+    text-decoration: none;
+    
+}
+main{
+    text-align: center;
+    overflow-y: hidden;
+}
+.knig{
+    height: 3vw;
+    width: 5vw;
+}
+.lower_images{
+    display: inline;
+    
+    vertical-align: middle;
+}
+.small_camera {
+    height: 3.5vw;
+    width: 3.5vw;
+    vertical-align:bottom;
+}
+.cursive{
+    font-style: italic;
+}
+.cameraman {
+    height: 16vw;
+    width: 35vw;
+}
+.backnig{
+    width: 35vw;
+}
+.violin{
+    width: 35vw;
+}
+
+.note{
+    height: 3.5vw;
+    width: 3.5vw;
+}
+.small_game{
+    height: 4vw;
+    width: 5.5vw;
+}
+.game{
+    height: 21vw;
+    width: 33vw;
+}
+.lowerogl{
+    font-size: 20px;
+    margin-top: 0.5vw;
+}
+#bigogl{
+    font-size: 27px;
+    margin-top: 1.5vw;
+}
+.startyoutube{
+   width: 85%;
+   /* border: 5px solid #24272c; */
+ border-radius: 4%;
+}
+
+/*footer{
+    background-color: #24272c;
+    width: 100%;
+    margin-top: 5vw;
+    font-family: "Zen Maru Gothic", monospace;
+    font-size:18px; 
+}
+.links{
+    margin:2.5vw;
+    margin-left: 20vw;
+    width: 140px;
+}
+.links li{
+    margin: 0.6vw;
+}
+.contacts{
+    margin-left:35vw;
+}
+.phone{
+    width:36px;
+    height:36px;
+}
+*/
+footer{
+  
+  background-color: #24272c;
+    width: 100%;
+    margin-top: 5vw;
+    font-family: "Zen Maru Gothic", monospace;
+    font-size:18px;
+   
+}  
+.links ul{
+  list-style: none; 
+  padding: 0; 
+  margin-left:0; 
+}
+.links{
+margin-left:27vw;
+ 
+}
+.links li {
+  margin: 8px 0; 
+}
+.contacts {
+  text-align: right; 
+}
+
+.phoneLine {
+  display: flex;
+  align-items: center; 
+  gap: 10px; 
+}
+.phone{
+     width:36px;
+    height:36px;
+}
+.footer-content {
+  display: flex;
+  color: white;
+  justify-content: space-between;
+  align-items: flex-start; 
+  padding: 20px 5vw;
+  box-sizing: border-box;
+}
+.email{
+    height: 30px;
+    width: 36px;
+}
+.EmailLine{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 2vw;
+}
+.links li{
+    cursor: pointer;
+}
+.version{
+    margin-top: 5vw;
+}
+.usefullLinks ul {
+    list-style: none; 
+  padding: 0; 
+  margin-left:0; 
+}
+.usefullLinks li{
+    margin: 8px 0; 
+}
